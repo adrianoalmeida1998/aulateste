@@ -21,3 +21,5 @@ nomeBuscado = input("Qual nome você busca?").strip()
 dadosEncontrados = user01.ListarUsuario(nomeBuscado)
 
 print(dadosEncontrados)
+
+#testando o codigo#
